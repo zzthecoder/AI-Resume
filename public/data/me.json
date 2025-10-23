@@ -1,0 +1,224 @@
+{
+  "name": "Marzook Mansoor",
+  "location": "Edmond, OK",
+  "bio": "Master's student in Information Technology with a strong foundation in cloud infrastructure, automation, analytics, and consulting. Experienced in developing AI-powered, data-driven, and cloud-integrated desktop and web applications. Skilled in Python, SQL, LLMs, and automation frameworks with a passion for digital transformation, consumer insights, and enterprise modernization.",
+  "tagline": "Transforming businesses through AI innovation and data-driven insights",
+  "professional_summary": "Demonstrated ability to collaborate cross-functionally, solve complex problems, and deliver innovative solutions in AI, cloud architecture, and business automation.",
+  "skills": [
+    "Python",
+    "SQL",
+    "JavaScript",
+    "R",
+    "PHP",
+    "REST APIs",
+    "AWS (Certified Cloud Practitioner - In Progress)",
+    "Azure",
+    "GCP",
+    "AI/ML",
+    "LLMs",
+    "LangChain",
+    "Transformers",
+    "Hugging Face",
+    "RAG (Retrieval-Augmented Generation)",
+    "scikit-learn",
+    "TensorFlow",
+    "Tableau",
+    "Power BI",
+    "Snowflake",
+    "Alteryx",
+    "SQL Server",
+    "PostgreSQL",
+    "UiPath",
+    "PySide6/Qt",
+    "PyInstaller",
+    "Chrome Extensions",
+    "Pega Systems",
+    "Agile/Scrum",
+    "Data Modeling",
+    "Process Mapping",
+    "A/B Testing",
+    "Business Architecture",
+    "Digital Transformation",
+    "Cloud Architecture",
+    "Automation & Orchestration",
+    "Sentiment Analysis",
+    "Data Analytics",
+    "Storytelling",
+    "React",
+    "TypeScript",
+    "Three.js",
+    "Tailwind CSS",
+    "Google Gemini APIs"
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Management Information Technology",
+      "school": "University of Oklahoma",
+      "location": "Norman, OK",
+      "period": "08/2023 – 05/2025",
+      "status": "Completed"
+    },
+    {
+      "degree": "Bachelor of Business Administration, Management Information Systems",
+      "school": "University of Oklahoma",
+      "location": "Norman, OK",
+      "period": "08/2021 – 05/2025",
+      "status": "Completed"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Cloud Practitioner (In Progress)",
+    "Microsoft Fundamentals (MS-900) – Planned",
+    "Google Cloud Digital Leader – Planned",
+    "Pega Business Architect – In Progress"
+  ],
+  "experience": [
+    {
+      "role": "Business Architect Intern – Pega",
+      "company": "Objectstream, Inc.",
+      "location": "Oklahoma City, OK",
+      "period": "09/2025 – 12/2025",
+      "type": "Internship",
+      "impact": "Contributed to digital transformation initiatives leveraging Pega to automate and optimize enterprise workflows. Designed and supported cloud-integrated business architecture solutions aligned with consulting best practices. Applied critical thinking, communication, and problem-solving skills to deliver scalable process improvements. Collaborated cross-functionally within Agile teams to meet client requirements and improve delivery outcomes."
+    },
+    {
+      "role": "Qualitative & Quantitative Insights Extern",
+      "company": "Beats by Dre (Extern Program)",
+      "location": "Remote",
+      "period": "09/2025 – 12/2025",
+      "type": "Externship",
+      "impact": "Explored how leading brands leverage consumer insights to guide strategic business decisions and product innovation. Performed sentiment analysis and consumer feedback analytics using Python and AI tools to uncover market trends. Synthesized qualitative and quantitative data into actionable insights on consumer behavior and emotional drivers. Developed practical skills in data analytics, storytelling, and business strategy through real-world brand challenges."
+    },
+    {
+      "role": "Business Analyst Intern",
+      "company": "Love's Travel Stop",
+      "location": "Oklahoma City, OK",
+      "period": "05/2025 – 08/2025",
+      "type": "Internship",
+      "impact": "Developed predictive analytics and reporting pipelines supporting data-driven decision-making. Automated cloud-based workflows with Python and SQL, reducing reporting latency by 21% and improving batch job performance from 52 to 41 minutes. Built interactive dashboards (Power BI, Tableau) to deliver actionable business insights. Collaborated with cross-functional teams to implement digital business improvements aligned with enterprise goals."
+    },
+    {
+      "role": "Graduate Assistant – Business Analysis & Database Admin",
+      "company": "University of Oklahoma",
+      "location": "Norman, OK",
+      "period": "05/2022 – 05/2025",
+      "type": "Academic",
+      "impact": "Supported teaching in SQL, statistics, and dashboard development using PostgreSQL and Tableau. Designed datasets and labs emphasizing real-world data analysis, automation, and analytics workflows. Maintained and optimized academic SQL Server databases ensuring performance and reporting accuracy."
+    },
+    {
+      "role": "Assistant Manager – Retail Operations",
+      "company": "EVM LLC",
+      "location": "Oklahoma City, OK",
+      "period": "2018 – 2022",
+      "type": "Full-time",
+      "impact": "Managed day-to-day retail operations while supervising a team of sales associates, ensuring operational efficiency and customer satisfaction. Oversaw financial reporting, budgeting, and revenue forecasting, maintaining profitability and cost control across multiple quarters. Led store modernization projects, integrating digital tools for inventory tracking, sales analytics, and process automation. Developed and mentored staff in customer service excellence, communication, and technology adoption for business improvement."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Avatar Chat Portfolio – My AI-Powered 3D Portfolio",
+      "description": "Built an interactive 3D portfolio where users can chat with an AI-powered avatar trained on personalized knowledge (best viewed on desktop). This web experience showcases modern AI and web technologies in an engaging, conversational format.",
+      "tech": ["React", "TypeScript", "Three.js", "Vite", "Tailwind CSS", "shadcn/ui", "Google Gemini 1.5 Flash", "RAG", "Vector Database"],
+      "link": "https://github.com/zzthecoder",
+      "year": 2025,
+      "highlights": [
+        "Integrated Google Gemini 1.5 Flash + RAG for context-based conversational responses backed by a vector database",
+        "Implemented a real-time 3D avatar via ReadyPlayer.me with smooth animations and lip sync",
+        "Engineered a modern front end with React 18, Vite, TypeScript, Tailwind, shadcn/ui and Three.js for performant 3D graphics"
+      ]
+    },
+    {
+      "title": "ChibiTomo – AI-Powered Desktop Pomodoro Companion",
+      "description": "Developed a Windows desktop application integrating AI and automation to enhance productivity and user engagement. This project demonstrates desktop app development with Python and AI integration.",
+      "tech": ["Python", "PySide6", "PyInstaller", "AI/ML", "Automation"],
+      "link": "https://github.com/zzthecoder/ChibiTomo",
+      "year": 2025,
+      "highlights": [
+        "Implemented contextual AI models, timers, and UI automation for a seamless experience",
+        "Packaged and deployed as a standalone executable using PyInstaller for user-friendly distribution",
+        "Created a cute, functional companion for productivity enhancement"
+      ]
+    },
+    {
+      "title": "Aesculapius AI – Intelligent Household Repair Assistant",
+      "description": "Built a privacy-first desktop AI assistant leveraging local LLM inference and RAG architecture for household repair diagnostics and guidance.",
+      "tech": ["Python", "Phi-3.5-mini", "llama-cpp", "RAG", "PySide6", "Local LLM"],
+      "link": "https://github.com/zzthecoder/Aesculapius-AI",
+      "year": 2025,
+      "highlights": [
+        "Integrated retrieval-augmented generation and contextual memory for personalized troubleshooting",
+        "Connected to APIs and databases for parts lookup and service recommendations",
+        "Privacy-focused: runs entirely locally without sending data to external servers"
+      ]
+    },
+    {
+      "title": "LinkedIn Sentiment Assistant – Chrome Extension",
+      "description": "Created a Chrome extension with AI-based sentiment analysis to enhance engagement on LinkedIn with intelligent automation features.",
+      "tech": ["JavaScript", "Chrome API", "Sentiment Analysis", "AI Automation"],
+      "link": "https://github.com/zzthecoder/LinkedIn-LikeBot",
+      "year": 2025,
+      "highlights": [
+        "Implemented smart automation features with adaptive selectors and toxicity filters",
+        "Delivered an intelligent browser tool integrating automation and analytics for user insight",
+        "Built with safety guardrails to ensure responsible usage"
+      ]
+    },
+    {
+      "title": "University of Oklahoma – Capstone & Applied Projects",
+      "description": "Developed ML models, UiPath bots, and cloud-based dashboards as part of capstone and applied coursework.",
+      "tech": ["Machine Learning", "UiPath", "Power BI", "Tableau", "SharePoint", "Power Apps", "Python"],
+      "link": "#",
+      "year": 2024,
+      "highlights": [
+        "Developed ML models to predict delivery outcomes and improve SLA compliance",
+        "Created UiPath bots and cloud-based dashboards for automation and analytics",
+        "Integrated SharePoint and Power Apps for real-time logistics visibility"
+      ]
+    }
+  ],
+  "fun_facts": [
+    "Born in India, moved to Oklahoma at age 8—proud of my Indian heritage and Oklahoma roots. This move shaped my perspective on adaptation and growth.",
+    "Love cats and cars; favorite foods are Mexican and Thai cuisine.",
+    "Built a 3D-printed medical device to help my cat's tail injury heal—nothing makes me happier than solving real problems for people I care about.",
+    "Passionate about fitness, volunteering, and giving back to my community.",
+    "Family-oriented: I want to honor my parents' sacrifices through my success and help others adopt better technology.",
+    "Lifelong learner who values continuous improvement and pushing boundaries in AI and technology."
+  ],
+  "leadership_and_honors": {
+    "leadership": [
+      "Cousins Presidential Club – Events Chair",
+      "UI/UX Club – Events Chair",
+      "MIS Club – Member",
+      "Multicultural Business Program – Member",
+      "EVM LLC – Assistant Manager",
+      "Edmond Soccer Club – Manager"
+    ],
+    "honors": [
+      "Love's Scholar",
+      "OU MIS Department Scholarship (Top 1/3)",
+      "OU President's/Dean's Honor Roll (8× total)"
+    ]
+  },
+  "notable_coursework": [
+    "Data Science and Analytics",
+    "Business Process Automation & AI",
+    "Cloud Computing",
+    "Analytics Programming (Python)",
+    "Databases and Business Intelligence",
+    "Business Strategy and Policy",
+    "Principles of Management",
+    "Financial Accounting",
+    "Business Finance"
+  ],
+  "goals": {
+    "short_term": "Business Architect / Associate Consultant specializing in AI and Digital Transformation—apply AI and analytics to solve measurable business problems and drive enterprise modernization.",
+    "long_term": "Lead teams or build a company that helps people transition to better technology while giving back to honor my parents' sacrifices and contribute to my community."
+  },
+  "contact": {
+    "email": "marzook.mansoor@outlook.com",
+    "phone": "(405) 588-9434",
+    "github": "https://github.com/zzthecoder",
+    "linkedin": "https://www.linkedin.com/in/marzook-mansoor/",
+    "twitter": "https://twitter.com/marzookmansoor"
+  }
+}
